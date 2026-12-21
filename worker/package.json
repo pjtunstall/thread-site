@@ -10,6 +10,6 @@
     "check": "wrangler check"
   },
   "devDependencies": {
-    "wrangler": "^4.105.0"
+    "wrangler": "^4.176.0"
   }
 }
